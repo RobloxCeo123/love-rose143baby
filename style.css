@@ -1,0 +1,70 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080310;
+    overflow: hidden;
+    font-family: Georgia, serif;
+    height: 100vh;
+}
+
+#scene {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.intro {
+    position: absolute;
+    top: 8%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    animation: appear 3s ease;
+    pointer-events: none;
+}
+
+.intro span {
+    color: #ff9bc9;
+    letter-spacing: 8px;
+    font-size: 12px;
+}
+
+.intro h1 {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.intro h2 {
+    font-size: 60px;
+    font-style: italic;
+    color: #ff9bc9;
+    text-shadow: 0 0 20px #ff278b;
+    margin: 10px;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #ffe0ef;
+}
+
+.signature {
+    position: absolute;
+    bottom: 25px;
+    width: 100%;
+    text-align: center;
+    color: #ff9bc9;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+@keyframes appear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
